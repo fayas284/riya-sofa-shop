@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riya Sofa Shop | Comfort Meets Style</title>
+    <meta name="description" content="Discover handcrafted sofas designed for life's best moments. Premium collections of L-shape sectionals, velvet recliners, and classic 3-seaters.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gray: {
+                            900: '#111827',
+                            100: '#f3f4f6',
+                        },
+                        sky: {
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+    <!-- Header -->
+    <header id="header" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#home" class="text-2xl font-bold tracking-tight text-gray-900 font-serif">Riya Sofa Shop</a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-sky-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Home</a>
+                    <a href="#catalog" class="text-gray-700 hover:text-sky-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Catalog</a>
+                    <a href="#services" class="text-gray-700 hover:text-sky-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
+                    <a href="#reviews" class="text-gray-700 hover:text-sky-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Reviews</a>
+                    <a href="#contact" class="text-gray-700 hover:text-sky-600 px-3 py-2 rounded-md text-sm font-medium transition-colors">Contact</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <div class="flex md:hidden">
+                    <button type="button" id="mobile-menu-btn" class="text-gray-700 hover:text-gray-900 focus:outline-none p-2 rounded-md">
+                        <i data-lucide="menu" class="h-6 w-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 w-full bg-white shadow-lg border-t border-gray-100">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#home" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-sky-600 hover:bg-gray-50">Home</a>
+                <a href="#catalog" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-sky-600 hover:bg-gray-50">Catalog</a>
+                <a href="#services" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-sky-600 hover:bg-gray-50">Services</a>
+                <a href="#reviews" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-sky-600 hover:bg-gray-50">Reviews</a>
+                <a href="#contact" class="mobile-link block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:text-sky-600 hover:bg-gray-50">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-20 lg:pt-28 pb-16 lg:pb-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left">
+                    <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl lg:text-5xl xl:text-6xl">
+                        <span class="block xl:inline">Where Comfort Meets</span>
+                        <span class="block text-sky-600 xl:inline">Contemporary Style.</span>
+                    </h1>
+                    <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-lg sm:max-w-xl sm:mx-auto md:mt-5 md:text-xl lg:mx-0">
+                        Discover handcrafted sofas designed for life's best moments. Elevate your living space with our premium collection.
+                    </p>
+                    <div class="mt-5 sm:mt-8 sm:flex sm:justify-center lg:justify-start">
+                        <div class="rounded-md shadow">
+                            <a href="#catalog" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-sky-600 hover:bg-sky-700 md:py-4 md:text-lg transition-all transform hover:scale-105">
+                                Explore Our Catalog
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center">
+                    <div class="relative mx-auto w-full rounded-lg shadow-lg lg:max-w-md overflow-hidden group">
+                        <img class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-105" src="hero_living_room.png" alt="Modern living room with comfortable sofa" onerror="this.src='https://placehold.co/800x600/e2e8f0/1e293b?text=Modern+Living+Room'">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold tracking-tight text-gray-900 sm:text-4xl">Our Premium Collections</h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">Handpicked designs for every home.</p>
+            </div>
+
+            <div class="mt-12 grid gap-8 mx-auto sm:grid-cols-2 lg:grid-cols-3 lg:max-w-none">
+                <!-- Card 1 -->
+                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex-shrink-0">
+                        <img class="h-48 w-full object-cover" src="l_shape_sectional.png" alt="L-Shape Sectional" onerror="this.src='https://placehold.co/600x400/e2e8f0/1e293b?text=L-Shape+Sectional'">
+                    </div>
+                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium text-sky-600">Family Favorite</p>
+                            <a href="#" class="block mt-2">
+                                <p class="text-xl font-semibold text-gray-900">L-Shape Sectionals</p>
+                                <p class="mt-3 text-base text-gray-500">Perfect for family gatherings. Spacious seating with modern aesthetics.</p>
+                            </a>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between">
+                            <p class="text-lg font-bold text-gray-900">Starting at $999</p>
+                            <button class="text-sky-600 hover:text-sky-700 font-medium flex items-center">
+                                View Details <i data-lucide="arrow-right" class="ml-1 h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex-shrink-0">
+                        <img class="h-48 w-full object-cover" src="velvet_recliner.png" alt="Velvet Recliner" onerror="this.src='https://placehold.co/600x400/e2e8f0/1e293b?text=Velvet+Recliner'">
+                    </div>
+                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium text-sky-600">Luxury Choice</p>
+                            <a href="#" class="block mt-2">
+                                <p class="text-xl font-semibold text-gray-900">Velvet Recliners</p>
+                                <p class="mt-3 text-base text-gray-500">Ultimate luxury and relaxation. Soft texture with ergonomic support.</p>
+                            </a>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between">
+                            <p class="text-lg font-bold text-gray-900">Starting at $599</p>
+                            <button class="text-sky-600 hover:text-sky-700 font-medium flex items-center">
+                                View Details <i data-lucide="arrow-right" class="ml-1 h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="flex flex-col rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300">
+                    <div class="flex-shrink-0">
+                        <img class="h-48 w-full object-cover" src="classic_3_seater.png" alt="Classic 3-Seater" onerror="this.src='https://placehold.co/600x400/e2e8f0/1e293b?text=Classic+3-Seater'">
+                    </div>
+                    <div class="flex-1 bg-white p-6 flex flex-col justify-between">
+                        <div class="flex-1">
+                            <p class="text-sm font-medium text-sky-600">Best Seller</p>
+                            <a href="#" class="block mt-2">
+                                <p class="text-xl font-semibold text-gray-900">Classic 3-Seaters</p>
+                                <p class="mt-3 text-base text-gray-500">Timeless design, lasting quality. Fits perfectly in any living room.</p>
+                            </a>
+                        </div>
+                        <div class="mt-6 flex items-center justify-between">
+                            <p class="text-lg font-bold text-gray-900">Starting at $799</p>
+                            <button class="text-sky-600 hover:text-sky-700 font-medium flex items-center">
+                                View Details <i data-lucide="arrow-right" class="ml-1 h-4 w-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900">Why Choose Riya Sofa Shop?</h2>
+                <p class="mt-4 text-lg text-gray-500">We are committed to excellence in every stitch.</p>
+            </div>
+            <div class="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-3">
+                <div class="text-center">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-sky-600 text-white mx-auto">
+                        <i data-lucide="gem" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Custom Design</h3>
+                    <p class="mt-2 text-base text-gray-500">Tailored to your specific needs and style preferences.</p>
+                </div>
+                <div class="text-center">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-sky-600 text-white mx-auto">
+                        <i data-lucide="ruler" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">Quality Materials</h3>
+                    <p class="mt-2 text-base text-gray-500">Sourced from the finest suppliers for durability and comfort.</p>
+                </div>
+                <div class="text-center">
+                    <div class="flex items-center justify-center h-12 w-12 rounded-md bg-sky-600 text-white mx-auto">
+                        <i data-lucide="shield-check" class="h-6 w-6"></i>
+                    </div>
+                    <h3 class="mt-6 text-lg font-medium text-gray-900">5-Year Warranty</h3>
+                    <p class="mt-2 text-base text-gray-500">Peace of mind with our comprehensive warranty coverage.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-extrabold text-center text-gray-900 mb-12">What Our Customers Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"The L-shape sectional transformed our living room. It's so comfortable and looks amazing!"</p>
+                    <p class="mt-4 font-bold text-gray-900">- Sarah Jenkins</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Excellent service and the velvet recliner is pure luxury. Highly recommended!"</p>
+                    <p class="mt-4 font-bold text-gray-900">- Michael Chen</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 flex">
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                            <i data-lucide="star" class="h-5 w-5 fill-current"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Great quality for the price. The delivery was smooth and the sofa is perfect."</p>
+                    <p class="mt-4 font-bold text-gray-900">- Emily Rodriguez</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-lg mx-auto md:max-w-none md:grid md:grid-cols-2 md:gap-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold text-gray-900">Get in Touch</h2>
+                    <p class="mt-4 text-lg text-gray-500">We'd love to hear from you. Visit our showroom or send us a message.</p>
+                    <div class="mt-8">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0">
+                                <i data-lucide="map-pin" class="h-6 w-6 text-sky-600"></i>
+                            </div>
+                            <div class="ml-3 text-base text-gray-500">
+                                <p>123 Furniture Lane, Design District, NY 10012</p>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex items-center">
+                            <div class="flex-shrink-0">
+                                <i data-lucide="phone" class="h-6 w-6 text-sky-600"></i>
+                            </div>
+                            <div class="ml-3 text-base text-gray-500">
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex items-center">
+                            <div class="flex-shrink-0">
+                                <i data-lucide="mail" class="h-6 w-6 text-sky-600"></i>
+                            </div>
+                            <div class="ml-3 text-base text-gray-500">
+                                <p>hello@riyasofashop.com</p>
+                            </div>
+                        </div>
+                        <div class="mt-8 flex space-x-6">
+                            <a href="#" class="text-gray-400 hover:text-sky-600">
+                                <span class="sr-only">Facebook</span>
+                                <i data-lucide="facebook" class="h-6 w-6"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-sky-600">
+                                <span class="sr-only">Instagram</span>
+                                <i data-lucide="instagram" class="h-6 w-6"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 md:mt-0">
+                    <form action="#" method="POST" class="grid grid-cols-1 gap-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700">Name</label>
+                            <div class="mt-1">
+                                <input type="text" name="name" id="name" autocomplete="name" class="py-3 px-4 block w-full shadow-sm focus:ring-sky-500 focus:border-sky-500 border-gray-300 rounded-md border" placeholder="Your Name">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
+                            <div class="mt-1">
+                                <input type="email" name="email" id="email" autocomplete="email" class="py-3 px-4 block w-full shadow-sm focus:ring-sky-500 focus:border-sky-500 border-gray-300 rounded-md border" placeholder="you@example.com">
+                            </div>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700">Message</label>
+                            <div class="mt-1">
+                                <textarea id="message" name="message" rows="4" class="py-3 px-4 block w-full shadow-sm focus:ring-sky-500 focus:border-sky-500 border border-gray-300 rounded-md" placeholder="How can we help you?"></textarea>
+                            </div>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full inline-flex justify-center py-3 px-6 border border-transparent shadow-sm text-base font-medium rounded-md text-white bg-sky-600 hover:bg-sky-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-sky-500 transition-colors">
+                                Send Message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="flex justify-center md:justify-start">
+                    <p class="text-white text-lg font-serif font-bold">Riya Sofa Shop</p>
+                </div>
+                <div class="mt-8 md:mt-0 md:order-1">
+                    <p class="text-center text-base text-gray-400">
+                        &copy; 2024 Riya Sofa Shop. All rights reserved.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        const links = document.querySelectorAll('.mobile-link');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Header Scroll Effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                header.classList.add('glass-nav');
+                header.classList.remove('bg-transparent');
+            } else {
+                header.classList.remove('glass-nav');
+                header.classList.add('bg-transparent');
+            }
+        });
+    </script>
+</body>
+</html>
